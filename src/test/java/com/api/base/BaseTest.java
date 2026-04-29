@@ -9,7 +9,7 @@ import org.testng.annotations.BeforeClass;
 public class BaseTest {
 
 	 protected RequestSpecification request;
-
+//before
     @BeforeClass
     public void setup() {
         
